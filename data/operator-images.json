@@ -247,6 +247,13 @@
       "last_modified": "Fri, 14 Aug 2026 13:26:03 GMT",
       "sha256": "0de1804a26141ed0f4817a9d51c9516fde1c48e3a2a16fe9b7d48e1d686c75e3"
     },
+    "pacote-barilocheessencial": {
+      "stem": "pacote-barilocheessencial",
+      "source_url": "https://viajandocomdesconto.com/img/e1e7397008fd771f.png",
+      "etag": "\"e1e7397008fd771f\"",
+      "last_modified": "",
+      "sha256": "80ec68f5d2fc83957b8b27819839ff24fc47b83c4b3086672e7872b01f7c3a66"
+    },
     "pacote-barradesaomiguelal": {
       "stem": "pacote-barradesaomiguelal",
       "source_url": "https://viajandocomdesconto.com/img/39c24b16a1db7fc0.png",
@@ -414,13 +421,6 @@
       "etag": "\"8c89f07a07b59c6f\"",
       "last_modified": "Wed, 26 Aug 2026 13:54:03 GMT",
       "sha256": "df3cf9e63c4ae423975baf2ed46d220194752555352f93e66d6fea7d9ae4d676"
-    },
-    "pacote-bonitocomgrutacatedraltr": {
-      "stem": "pacote-bonitocomgrutacatedraltr",
-      "source_url": "https://viajandocomdesconto.com/img/6d1f48f8eb41e0fd.png",
-      "etag": "\"6d1f48f8eb41e0fd\"",
-      "last_modified": "Thu, 06 Aug 2026 20:06:18 GMT",
-      "sha256": "f6428bfccb3fe633169708a6d940a7534916970218b1812b747d95f97adefa13"
     },
     "pacote-buenosairescomcitytourgr": {
       "stem": "pacote-buenosairescomcitytourgr",
@@ -1016,13 +1016,6 @@
       "etag": "\"a25b452d2323dc14\"",
       "last_modified": "Wed, 12 Aug 2026 13:40:25 GMT",
       "sha256": "e657c6824afadf489a40aab71e2dc012659072eaea8354160ef47cffe57ca40f"
-    },
-    "pacote-fantasiasdeinvernoeauror": {
-      "stem": "pacote-fantasiasdeinvernoeauror",
-      "source_url": "https://viajandocomdesconto.com/img/4998e218dfbca5d9.png",
-      "etag": "\"4998e218dfbca5d9\"",
-      "last_modified": "Wed, 12 Aug 2026 14:19:00 GMT",
-      "sha256": "aec667588aef1f3e59571491b4007f24afb95115ca4eff84874e6369ee370130"
     },
     "pacote-fernandodenoronhacomcami": {
       "stem": "pacote-fernandodenoronhacomcami",
@@ -2032,13 +2025,6 @@
       "last_modified": "",
       "sha256": "078a13ba721730a5352ea19422a2740515febe1ba8fbd414aa85558b5b041571"
     },
-    "pacote-perolasdeyucatan": {
-      "stem": "pacote-perolasdeyucatan",
-      "source_url": "https://viajandocomdesconto.com/img/2729e0b3e3cbb01b.png",
-      "etag": "\"2729e0b3e3cbb01b\"",
-      "last_modified": "Tue, 28 Jul 2026 11:47:52 GMT",
-      "sha256": "9c0cf5436331b00a67a4960f4216550e875bcd8331eaaf3cc166d91c34a2c47e"
-    },
     "pacote-perudespertaremmachupicc": {
       "stem": "pacote-perudespertaremmachupicc",
       "source_url": "https://viajandocomdesconto.com/img/bff9ca3e2f126d3d.webp",
@@ -2087,13 +2073,6 @@
       "etag": "\"9c9e722872960f09\"",
       "last_modified": "Mon, 28 Sep 2026 15:39:24 GMT",
       "sha256": "92405e8325493ae5b4647611313403c00d6c5f18178b6753bdb3335ab63f1a54"
-    },
-    "pacote-portodegalinhascommarago": {
-      "stem": "pacote-portodegalinhascommarago",
-      "source_url": "https://viajandocomdesconto.com/img/98ee4e197e7e7790.webp",
-      "etag": "\"98ee4e197e7e7790\"",
-      "last_modified": "Sun, 19 Jul 2026 23:57:53 GMT",
-      "sha256": "c7a29d67bd8801884057482c00a82921ff11e6a054734ebd39fc7df7594a0cc4"
     },
     "pacote-portodegalinhascommarago-2": {
       "stem": "pacote-portodegalinhascommarago-2",
