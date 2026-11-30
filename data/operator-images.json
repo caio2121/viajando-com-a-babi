@@ -247,6 +247,13 @@
       "last_modified": "Fri, 14 Aug 2026 13:26:03 GMT",
       "sha256": "0de1804a26141ed0f4817a9d51c9516fde1c48e3a2a16fe9b7d48e1d686c75e3"
     },
+    "pacote-barcelonasuicaepariscoma": {
+      "stem": "pacote-barcelonasuicaepariscoma",
+      "source_url": "https://viajandocomdesconto.com/img/0de170a048cf22e0.webp",
+      "etag": "\"0de170a048cf22e0\"",
+      "last_modified": "",
+      "sha256": "fd63139fdde5316681b2632ca8b339058d0d3b137acec0d5294241a75cbfc471"
+    },
     "pacote-barilocheessencial": {
       "stem": "pacote-barilocheessencial",
       "source_url": "https://viajandocomdesconto.com/img/e1e7397008fd771f.png",
@@ -267,6 +274,13 @@
       "etag": "\"8e1c8d4306039732\"",
       "last_modified": "Tue, 04 Aug 2026 14:35:24 GMT",
       "sha256": "1768120331f44d79e5f48e7ee421d6b904db989dcc35592da7004fec6cac8b72"
+    },
+    "pacote-beachparkresortscomtrans": {
+      "stem": "pacote-beachparkresortscomtrans",
+      "source_url": "https://viajandocomdesconto.com/img/a99eaef984ede23f.webp",
+      "etag": "\"a99eaef984ede23f\"",
+      "last_modified": "",
+      "sha256": "1abe839d74cb726fb1f8cfb6a3cf8961405153f8420f17b821691ce61dc31114"
     },
     "pacote-belezasdocaribecolombian": {
       "stem": "pacote-belezasdocaribecolombian",
@@ -1395,13 +1409,6 @@
       "last_modified": "Tue, 04 Aug 2026 14:41:06 GMT",
       "sha256": "858a7e4044671c774701e1aaaa303249f7098517ea7a9a0891fff9a5461df60a"
     },
-    "pacote-indiaedubai": {
-      "stem": "pacote-indiaedubai",
-      "source_url": "https://viajandocomdesconto.com/img/93f9449f83a2b2f0.png",
-      "etag": "\"93f9449f83a2b2f0\"",
-      "last_modified": "Fri, 31 Jul 2026 21:30:44 GMT",
-      "sha256": "699398fbade806f635ec97c2e16399e025ebb67599299b1c5c2579f45d6bc596"
-    },
     "pacote-indiamisticaeimperial": {
       "stem": "pacote-indiamisticaeimperial",
       "source_url": "https://viajandocomdesconto.com/img/0f83b1e12fc2cbd2.webp",
@@ -1780,13 +1787,6 @@
       "last_modified": "Tue, 25 Aug 2026 13:20:30 GMT",
       "sha256": "6b538bf8cbc8f65ec650a7e0ba15ae37d6e7a6fd13c58e4587bdac4740c1bad9"
     },
-    "pacote-mercadosdenatalnasuica": {
-      "stem": "pacote-mercadosdenatalnasuica",
-      "source_url": "https://viajandocomdesconto.com/img/2bd17fe664c58572.png",
-      "etag": "\"2bd17fe664c58572\"",
-      "last_modified": "Tue, 04 Aug 2026 17:39:26 GMT",
-      "sha256": "7c60b6219419a6f9b381f53f5975fd80c63e8b1ce343b6af0303e6001e526244"
-    },
     "pacote-miamicompuntacanaomelhor": {
       "stem": "pacote-miamicompuntacanaomelhor",
       "source_url": "https://viajandocomdesconto.com/img/34dd492642d2f04a.webp",
@@ -2018,6 +2018,13 @@
       "last_modified": "Wed, 12 Aug 2026 13:40:25 GMT",
       "sha256": "addc0259935fb13aca17b876282711bc78fa560f56b234ed40c35aabe7d36dae"
     },
+    "pacote-patagoniabuenosaires2noi": {
+      "stem": "pacote-patagoniabuenosaires2noi",
+      "source_url": "https://viajandocomdesconto.com/img/75936c6c4fffaeaa.webp",
+      "etag": "\"75936c6c4fffaeaa\"",
+      "last_modified": "",
+      "sha256": "0533fabfd133793135c7305aea475446cd55e8a938e63cbe8838f7b57b0cba7c"
+    },
     "pacote-patagoniaexpress": {
       "stem": "pacote-patagoniaexpress",
       "source_url": "https://viajandocomdesconto.com/img/53042c26c8a56ad4.webp",
@@ -2227,13 +2234,6 @@
       "etag": "\"ee4526dac48aa9f4\"",
       "last_modified": "Tue, 11 Aug 2026 20:16:40 GMT",
       "sha256": "bfae8b1316629d3edc2bac5477e0dcdc7faa99a7d518d990457bb31c7c40aa6b"
-    },
-    "pacote-puntacanacomtransfergrat": {
-      "stem": "pacote-puntacanacomtransfergrat",
-      "source_url": "https://viajandocomdesconto.com/img/6c6b4d4945e47035.webp",
-      "etag": "\"6c6b4d4945e47035\"",
-      "last_modified": "",
-      "sha256": "d9023498cb39e24ed3ec87699418ed45753c067794ba9641c8dc12f7ed10788e"
     },
     "pacote-puntacanatransfergratis-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
       "stem": "pacote-puntacanatransfergratis-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
@@ -2710,13 +2710,6 @@
       "etag": "\"15ddb9b4d5d2bc49\"",
       "last_modified": "Mon, 24 Aug 2026 14:01:48 GMT",
       "sha256": "1be12d19401bfb3fa87ecc3685f150657ebbecd7b6b097c2d3a0e29944fb9bdf"
-    },
-    "pacote-tresemiradosdubaiabudhab": {
-      "stem": "pacote-tresemiradosdubaiabudhab",
-      "source_url": "https://viajandocomdesconto.com/img/25eefc9d45d56110.png",
-      "etag": "\"25eefc9d45d56110\"",
-      "last_modified": "Fri, 31 Jul 2026 21:29:11 GMT",
-      "sha256": "0b713a01f0201d45891d7e2e63df8ef004b24ccabf426231ace7d708673f7ced"
     },
     "pacote-tunisiamaltapremium20271": {
       "stem": "pacote-tunisiamaltapremium20271",
