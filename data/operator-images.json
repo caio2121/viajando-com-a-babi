@@ -9,6 +9,13 @@
       "last_modified": "Thu, 15 Oct 2026 11:47:00 GMT",
       "sha256": "6ab3ed236826d9917f65ef287c91a87d37f4672e0402b486f6b35e7aa608b476"
     },
+    "pacote-2x1admiravelturquiadeinv": {
+      "stem": "pacote-2x1admiravelturquiadeinv",
+      "source_url": "https://viajandocomdesconto.com/img/1263170e361c8773.webp",
+      "etag": "\"1263170e361c8773\"",
+      "last_modified": "",
+      "sha256": "4eefe6520a39e27b861b1d11b7023d8a43277016863841a24a9fff6524bb67e0"
+    },
     "pacote-2x1admiravelturquiadever": {
       "stem": "pacote-2x1admiravelturquiadever",
       "source_url": "https://viajandocomdesconto.com/img/3df1d0fb6eb09555.png",
@@ -177,6 +184,13 @@
       "last_modified": "",
       "sha256": "c8798b47891473845f13e8669f35cb7142210cb865898e408aeecb66d2cdd184"
     },
+    "pacote-asmaravilhasdainglaterra": {
+      "stem": "pacote-asmaravilhasdainglaterra",
+      "source_url": "https://viajandocomdesconto.com/img/6e7d681fc8293e72.webp",
+      "etag": "\"6e7d681fc8293e72\"",
+      "last_modified": "",
+      "sha256": "c356ce55e86d9926ab4f78b8bb8982537fd5ea592fa78d058f846dc8d99f6ebe"
+    },
     "pacote-bahia3em1comtransfergrat": {
       "stem": "pacote-bahia3em1comtransfergrat",
       "source_url": "https://viajandocomdesconto.com/img/813265a98f69b33b.webp",
@@ -204,20 +218,6 @@
       "etag": "\"c3ed474c8dd7b887\"",
       "last_modified": "",
       "sha256": "99e6bcd98f6eb8006f4da3d1de2f8c20375505c590b466b45cd3bc3a8a4052ee"
-    },
-    "pacote-balneariocamboriupassapo-2": {
-      "stem": "pacote-balneariocamboriupassapo-2",
-      "source_url": "https://viajandocomdesconto.com/img/16484d4d6ac330f7.png",
-      "etag": "\"16484d4d6ac330f7\"",
-      "last_modified": "Thu, 30 Jul 2026 14:04:31 GMT",
-      "sha256": "03636e66165c5a14dbcee6be76fbb6d2c3b45d7e17881fc097b1d2631942d975"
-    },
-    "pacote-balneariocamboriupassapo-4": {
-      "stem": "pacote-balneariocamboriupassapo-4",
-      "source_url": "https://viajandocomdesconto.com/img/d98bcd5f294dad75.png",
-      "etag": "\"d98bcd5f294dad75\"",
-      "last_modified": "Wed, 14 Oct 2026 19:19:22 GMT",
-      "sha256": "1df88bffd264184e58b37663836a79978536abe0fb22d5973b1cc090bff72b6f"
     },
     "pacote-balneariocamboriupassapo-5": {
       "stem": "pacote-balneariocamboriupassapo-5",
@@ -478,13 +478,6 @@
       "last_modified": "",
       "sha256": "70c43ef50673c2bfa8812c31a63ba26b0421ba4421eed118ae75b13b58146ba3"
     },
-    "pacote-buenosairesessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
-      "stem": "pacote-buenosairesessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
-      "source_url": "https://viajandocomdesconto.com/img/62fe58c83aed6d1b.png",
-      "etag": "\"62fe58c83aed6d1b\"",
-      "last_modified": "",
-      "sha256": "8319562902c16b52a11cebd6b7985305b3619255694d283c09fb5f1e549e67c0"
-    },
     "pacote-buenosairestango2x1comsh": {
       "stem": "pacote-buenosairestango2x1comsh",
       "source_url": "https://viajandocomdesconto.com/img/beb51d6e808d1b87.webp",
@@ -548,6 +541,13 @@
       "last_modified": "",
       "sha256": "80f8bb8727ce059ebb5ff5f260e3eaff57a8374153ba63231951c64aa24f3de0"
     },
+    "pacote-caribecolombianohistoria": {
+      "stem": "pacote-caribecolombianohistoria",
+      "source_url": "https://viajandocomdesconto.com/img/5f5b2f5fd95257b7.webp",
+      "etag": "\"5f5b2f5fd95257b7\"",
+      "last_modified": "",
+      "sha256": "a1cb8880cf96e6d15a2296082719837a21a879bb54e945381751fd995900b127"
+    },
     "pacote-carmelcumbucoresort": {
       "stem": "pacote-carmelcumbucoresort",
       "source_url": "https://viajandocomdesconto.com/img/414a4047c0129247.webp",
@@ -561,13 +561,6 @@
       "etag": "\"9d77a5b8ddfe29b4\"",
       "last_modified": "",
       "sha256": "04ef2c51dfd02b8f26325b7eb4d98e664e200400f5745524d07d56e9190ea3e4"
-    },
-    "pacote-casaemorlando4parquesdis": {
-      "stem": "pacote-casaemorlando4parquesdis",
-      "source_url": "https://viajandocomdesconto.com/img/a74c21ec25b06d9c.png",
-      "etag": "\"a74c21ec25b06d9c\"",
-      "last_modified": "Fri, 31 Jul 2026 20:03:10 GMT",
-      "sha256": "f0961ee217cfda4e07081ef81124baa5ac922dafba41dc21523eb5c0c58afc94"
     },
     "pacote-casaemorlandopromocional": {
       "stem": "pacote-casaemorlandopromocional",
@@ -631,6 +624,13 @@
       "etag": "\"e41f442b6de4d798\"",
       "last_modified": "",
       "sha256": "022171b62720f41002ee34b00823581244b1ce70020462677b2fba083cbcacf4"
+    },
+    "pacote-dedublinalondres": {
+      "stem": "pacote-dedublinalondres",
+      "source_url": "https://viajandocomdesconto.com/img/a2375468d6a75b36.webp",
+      "etag": "\"a2375468d6a75b36\"",
+      "last_modified": "",
+      "sha256": "a4d82113f83c4205464573d17b921adb99ae5b6cd570e7e6c5fbc80ec8bd38b8"
     },
     "pacote-demadriamarraquechcommad": {
       "stem": "pacote-demadriamarraquechcommad",
@@ -1122,6 +1122,13 @@
       "last_modified": "Mon, 21 Sep 2026 14:53:02 GMT",
       "sha256": "c27db04e1a4b1b297cfcff0e9eb6a297bfcd4ea2c0413a0b7861050cf290e1a3"
     },
+    "pacote-fozdoiguacucompasseiosca-2": {
+      "stem": "pacote-fozdoiguacucompasseiosca-2",
+      "source_url": "https://viajandocomdesconto.com/img/313f3a1576554784.webp",
+      "etag": "\"313f3a1576554784\"",
+      "last_modified": "",
+      "sha256": "fb61b604d92811df401e16cfcf644a9be5efeda00fad920913b399249f73f6e0"
+    },
     "pacote-fozdoiguacucompleto": {
       "stem": "pacote-fozdoiguacucompleto",
       "source_url": "https://viajandocomdesconto.com/img/cc488043d79ffa45.webp",
@@ -1443,6 +1450,13 @@
       "etag": "\"de42e131f87baaea\"",
       "last_modified": "",
       "sha256": "f7ace60fc5316145b081f38cd2016dd0456af5622ed5a406800d23218d29a2d0"
+    },
+    "pacote-italiacapitaissuicasepar": {
+      "stem": "pacote-italiacapitaissuicasepar",
+      "source_url": "https://viajandocomdesconto.com/img/ff11d11ce78a11eb.webp",
+      "etag": "\"ff11d11ce78a11eb\"",
+      "last_modified": "",
+      "sha256": "75165bfc33979e60b599432fa34274db0b229ff158e135f4957a587fbcc3a155"
     },
     "pacote-italiaesuica": {
       "stem": "pacote-italiaesuica",
@@ -1850,13 +1864,6 @@
       "last_modified": "Mon, 27 Jul 2026 11:40:41 GMT",
       "sha256": "c6b0fdd04f465c6582d983d9d7857a9247073fce27fe468562beaacd290ef885"
     },
-    "pacote-natalluzdegramadocomfond": {
-      "stem": "pacote-natalluzdegramadocomfond",
-      "source_url": "https://viajandocomdesconto.com/img/8b380a57db6daa9f.webp",
-      "etag": "\"8b380a57db6daa9f\"",
-      "last_modified": "",
-      "sha256": "c358c42fc60201c40dfd155ede9c6e951b3c1a7bc6bf4430de82022d6d7ca23e"
-    },
     "pacote-natalluzdegramadoespetac": {
       "stem": "pacote-natalluzdegramadoespetac",
       "source_url": "https://viajandocomdesconto.com/img/31c1d251d3bc89f3.png",
@@ -1912,6 +1919,13 @@
       "etag": "\"6606d2fe6d352d5f\"",
       "last_modified": "Mon, 14 Sep 2026 20:57:59 GMT",
       "sha256": "5a4ee6e65bc295c082ab1e0b204df46b19669f2aa76f648765ac9a45384b9c58"
+    },
+    "pacote-omelhordetailandiaephuke": {
+      "stem": "pacote-omelhordetailandiaephuke",
+      "source_url": "https://viajandocomdesconto.com/img/3b5743162c55777d.webp",
+      "etag": "\"3b5743162c55777d\"",
+      "last_modified": "",
+      "sha256": "da05318bb1f9f8dbe36c12a03ae5996a7d786a34a1e0781eaaa193e601af1513"
     },
     "pacote-orlando4parquesdisney2un": {
       "stem": "pacote-orlando4parquesdisney2un",
@@ -2179,6 +2193,13 @@
       "last_modified": "",
       "sha256": "015847e1e068dc002310eba0451cae84c04bc44fd6fd52b89431d0552eef8866"
     },
+    "pacote-portugalportoessencialfe": {
+      "stem": "pacote-portugalportoessencialfe",
+      "source_url": "https://viajandocomdesconto.com/img/be346cdd0c5c2ad4.webp",
+      "etag": "\"be346cdd0c5c2ad4\"",
+      "last_modified": "",
+      "sha256": "fa20c5687c7ac262fc66ff1d75f93c3a5444bb3478493e25355052d21cafa577"
+    },
     "pacote-portugalreveillon2027eml": {
       "stem": "pacote-portugalreveillon2027eml",
       "source_url": "https://viajandocomdesconto.com/img/c5dbeb3068375548.png",
@@ -2213,6 +2234,13 @@
       "etag": "\"ee4526dac48aa9f4\"",
       "last_modified": "Tue, 11 Aug 2026 20:16:40 GMT",
       "sha256": "bfae8b1316629d3edc2bac5477e0dcdc7faa99a7d518d990457bb31c7c40aa6b"
+    },
+    "pacote-puntacanaessencial": {
+      "stem": "pacote-puntacanaessencial",
+      "source_url": "https://viajandocomdesconto.com/img/a2a5f3b45783beb1.png",
+      "etag": "\"a2a5f3b45783beb1\"",
+      "last_modified": "",
+      "sha256": "fc030fa0ad7517dfbf6e6416e5bba4badc9980c0a7ecbe59f97bcd720f073349"
     },
     "pacote-puntacanatransfergratis-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
       "stem": "pacote-puntacanatransfergratis-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
@@ -2389,6 +2417,13 @@
       "last_modified": "",
       "sha256": "b7827899f827d4dca277ed717052c9e4cd184a7142e478ed3bbbaebea1f297f0"
     },
+    "pacote-santiagocitytourparquefa-2": {
+      "stem": "pacote-santiagocitytourparquefa-2",
+      "source_url": "https://viajandocomdesconto.com/img/d7ce74bda3e2ed85.webp",
+      "etag": "\"d7ce74bda3e2ed85\"",
+      "last_modified": "",
+      "sha256": "8ab5fbcf65e6149d91c27c5b26c85d27b8a547cb7a3b0a1c2d0d3d1b4ca8b216"
+    },
     "pacote-santiagocomcordilheirasc": {
       "stem": "pacote-santiagocomcordilheirasc",
       "source_url": "https://viajandocomdesconto.com/img/cdab75f8b6b5a6a2.webp",
@@ -2451,13 +2486,6 @@
       "etag": "\"8d2632b142f03e6a\"",
       "last_modified": "Sun, 19 Jul 2026 23:57:53 GMT",
       "sha256": "e5baa0d47c83045adc88d2d706b89a0af212a182b993c953dce8186298b113c9"
-    },
-    "pacote-showedsheeranlooptour": {
-      "stem": "pacote-showedsheeranlooptour",
-      "source_url": "https://viajandocomdesconto.com/img/75e04988f3a706e8.webp",
-      "etag": "\"75e04988f3a706e8\"",
-      "last_modified": "Sun, 19 Jul 2026 23:57:53 GMT",
-      "sha256": "a2ed5903e4d76ee379cf31add95d80f3b545f7f5ba3bd15bd0a92af4a7b1c378"
     },
     "pacote-showsandyjuniorsomentetr-3": {
       "stem": "pacote-showsandyjuniorsomentetr-3",
@@ -2564,13 +2592,6 @@
       "last_modified": "",
       "sha256": "d37c8b68ebd56d77f3ea32f158e565b6c1f340eaa82167ed0c770ecccc179823"
     },
-    "pacote-superdubaitailandiaeindi": {
-      "stem": "pacote-superdubaitailandiaeindi",
-      "source_url": "https://viajandocomdesconto.com/img/4f67a8e2fa80a23b.png",
-      "etag": "\"4f67a8e2fa80a23b\"",
-      "last_modified": "Fri, 31 Jul 2026 21:33:12 GMT",
-      "sha256": "d36727047672329dcce69bd1bdbe29925163529de8e6a26dc2e2929db109e8ed"
-    },
     "pacote-superpromoturquiaparatod": {
       "stem": "pacote-superpromoturquiaparatod",
       "source_url": "https://viajandocomdesconto.com/img/ed3c269d9a3553cb.webp",
@@ -2640,13 +2661,6 @@
       "etag": "\"0c21d2cd5689ddd6\"",
       "last_modified": "Fri, 14 Aug 2026 13:26:02 GMT",
       "sha256": "ae48932229810fbc6f60e987466a15fab05893ce0f09a0807a46e37a8c7a14d7"
-    },
-    "pacote-toquiocomomontefujiepequ": {
-      "stem": "pacote-toquiocomomontefujiepequ",
-      "source_url": "https://viajandocomdesconto.com/img/1b1516320ffe3cf2.png",
-      "etag": "\"1b1516320ffe3cf2\"",
-      "last_modified": "Mon, 27 Jul 2026 14:52:50 GMT",
-      "sha256": "865a44783aed089e18a8ac206d1bf8eeba62c620c0cadbbd180fb388f70a6dcc"
     },
     "pacote-toquiohakoneemontefuji": {
       "stem": "pacote-toquiohakoneemontefuji",
@@ -2746,13 +2760,6 @@
       "last_modified": "",
       "sha256": "32f8f505b99ccc98067bd46d1a8f8dbe9aea5f1787775ec239e189832de35ed4"
     },
-    "pacote-uruguayaniversariodemace": {
-      "stem": "pacote-uruguayaniversariodemace",
-      "source_url": "https://viajandocomdesconto.com/img/cbcedfeb762bd16d.webp",
-      "etag": "\"cbcedfeb762bd16d\"",
-      "last_modified": "",
-      "sha256": "32f8f505b99ccc98067bd46d1a8f8dbe9aea5f1787775ec239e189832de35ed4"
-    },
     "pacote-uruguayaniversariodeport": {
       "stem": "pacote-uruguayaniversariodeport",
       "source_url": "https://viajandocomdesconto.com/img/cbcedfeb762bd16d.webp",
@@ -2815,6 +2822,13 @@
       "etag": "\"da1c62638a169acf\"",
       "last_modified": "",
       "sha256": "2bea5d52dbd88bc281d5feef2deb364205cd70181105da839e573b34a9edd8cb"
+    },
+    "pacote-vilagaleecoresortpernamb-2": {
+      "stem": "pacote-vilagaleecoresortpernamb-2",
+      "source_url": "https://viajandocomdesconto.com/img/550ca4724980cb9f.webp",
+      "etag": "\"550ca4724980cb9f\"",
+      "last_modified": "",
+      "sha256": "7917a3576dfb328c783225d05fec2dc3e8f10535e57e57e69cd5e24a61c2cbb0"
     },
     "pacote-vilagalemaresresortcomtr": {
       "stem": "pacote-vilagalemaresresortcomtr",
