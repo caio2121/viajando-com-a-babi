@@ -814,13 +814,6 @@
       "last_modified": "Thu, 30 Jul 2026 14:23:48 GMT",
       "sha256": "d8270da672c01c52a8f0e1e53c0f42fe4d33ee6fa258eb0babc9afd8f7ba80ec"
     },
-    "pacote-fozdoiguacucomcataratasp": {
-      "stem": "pacote-fozdoiguacucomcataratasp",
-      "source_url": "https://viajandocomdesconto.com/img/12000247ee0c2235.png",
-      "etag": "\"12000247ee0c2235\"",
-      "last_modified": "Tue, 29 Sep 2026 13:12:30 GMT",
-      "sha256": "00bbb70f84599ecba14ba0826a921c18bf3591f795865ccbed0e047edb126eaa"
-    },
     "pacote-fozdoiguacucompasseiosca": {
       "stem": "pacote-fozdoiguacucompasseiosca",
       "source_url": "https://viajandocomdesconto.com/img/b01fee6961aedc6b.png",
@@ -1821,6 +1814,13 @@
       "etag": "\"d7ce74bda3e2ed85\"",
       "last_modified": "",
       "sha256": "8ab5fbcf65e6149d91c27c5b26c85d27b8a547cb7a3b0a1c2d0d3d1b4ca8b216"
+    },
+    "pacote-santiagoessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+      "stem": "pacote-santiagoessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "source_url": "https://viajandocomdesconto.com/img/b796774c08742158.png",
+      "etag": "\"b796774c08742158\"",
+      "last_modified": "",
+      "sha256": "d8c00014e9981081920f2c1010e92d9930295e38f809534d7abcff6fa8caf846"
     },
     "pacote-saomigueldogostosocomnat": {
       "stem": "pacote-saomigueldogostosocomnat",
