@@ -438,17 +438,10 @@
     },
     "pacote-disneycelebraemcuritibas": {
       "stem": "pacote-disneycelebraemcuritibas",
-      "source_url": "https://viajandocomdesconto.com/natal-curitiba/assets/fotos/show-personagens.webp",
-      "etag": "\"99df9b3e510a8886\"",
+      "source_url": "https://viajandocomdesconto.com/img/4424e7ad1460974f.webp",
+      "etag": "\"4424e7ad1460974f\"",
       "last_modified": "",
-      "sha256": "99df9b3e510a8886cb5114d596e615a811f902d971fcf286d437a2a9c62d4fbc"
-    },
-    "pacote-disneycelebraemcuritibau": {
-      "stem": "pacote-disneycelebraemcuritibau",
-      "source_url": "https://viajandocomdesconto.com/natal-curitiba/assets/fotos/show-personagens.webp",
-      "etag": "\"99df9b3e510a8886\"",
-      "last_modified": "Fri, 09 Oct 2026 12:26:48 GMT",
-      "sha256": "99df9b3e510a8886cb5114d596e615a811f902d971fcf286d437a2a9c62d4fbc"
+      "sha256": "a8fbd30000292cf347e2c827d469fbc410d50da27333a59ff68dfa6443975aff"
     },
     "pacote-dubaimagicocommaldivas": {
       "stem": "pacote-dubaimagicocommaldivas",
@@ -855,13 +848,6 @@
       "etag": "\"5fbaa27bd27f7f51\"",
       "last_modified": "",
       "sha256": "378013eafbe6793da9b62235e03301bd30acecce90bca0a176863784abc53f40"
-    },
-    "pacote-gramadocomexpressonatali": {
-      "stem": "pacote-gramadocomexpressonatali",
-      "source_url": "https://viajandocomdesconto.com/img/2d8f064b85e699cc.webp",
-      "etag": "\"2d8f064b85e699cc\"",
-      "last_modified": "",
-      "sha256": "d94e0a2334c286780a0ca4a73d2582f8ce1e0a30cbcd546929570ad021edac0a"
     },
     "pacote-gramadocomfouduetourvini": {
       "stem": "pacote-gramadocomfouduetourvini",
