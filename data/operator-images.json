@@ -1262,20 +1262,6 @@
       "last_modified": "",
       "sha256": "d6e654b80d53e14af3b5e7b30e0e0087282df5f2f706d84226f56a5bdc0947fb"
     },
-    "pacote-mercadillosdenavidadence": {
-      "stem": "pacote-mercadillosdenavidadence",
-      "source_url": "https://viajandocomdesconto.com/img/b4860e1879938c24.png",
-      "etag": "\"b4860e1879938c24\"",
-      "last_modified": "Mon, 31 Aug 2026 13:48:22 GMT",
-      "sha256": "869bc93d657243fa2143287fafd91e3b64f03cc6bfb24c7d5a51a91852cc0ea6"
-    },
-    "pacote-mercadosdenatalnapolonia": {
-      "stem": "pacote-mercadosdenatalnapolonia",
-      "source_url": "https://viajandocomdesconto.com/img/063aa929f93cc9b5.png",
-      "etag": "\"063aa929f93cc9b5\"",
-      "last_modified": "Tue, 25 Aug 2026 13:20:30 GMT",
-      "sha256": "6b538bf8cbc8f65ec650a7e0ba15ae37d6e7a6fd13c58e4587bdac4740c1bad9"
-    },
     "pacote-minitourflorencepisaveni": {
       "stem": "pacote-minitourflorencepisaveni",
       "source_url": "https://viajandocomdesconto.com/img/dee7d018aca5e7c7.png",
@@ -1919,13 +1905,6 @@
       "etag": "\"48c5d3a2ba42e899\"",
       "last_modified": "",
       "sha256": "dbec170d4e0ecc8a5992322beafc0761bd9329bd3e7613b36de9271ef7816106"
-    },
-    "pacote-stn2617mercadillosdenavi": {
-      "stem": "pacote-stn2617mercadillosdenavi",
-      "source_url": "https://viajandocomdesconto.com/img/d7ff57b8c55ab67e.png",
-      "etag": "\"d7ff57b8c55ab67e\"",
-      "last_modified": "Wed, 16 Sep 2026 14:16:01 GMT",
-      "sha256": "b4a9975e686fcca175d7973ac13d7c022c3c5c0d4e5356a0a922d35fc3056541"
     },
     "pacote-suicacompleta": {
       "stem": "pacote-suicacompleta",
