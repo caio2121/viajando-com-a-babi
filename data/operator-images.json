@@ -268,13 +268,6 @@
       "last_modified": "",
       "sha256": "a8bddd9d4e6473fe9b1da37b50050186045824a6d23250deb18817c023ddf531"
     },
-    "pacote-bolzanoealemumajornadade": {
-      "stem": "pacote-bolzanoealemumajornadade",
-      "source_url": "https://viajandocomdesconto.com/img/de42e131f87baaea.png",
-      "etag": "\"de42e131f87baaea\"",
-      "last_modified": "Fri, 31 Jul 2026 19:12:37 GMT",
-      "sha256": "f7ace60fc5316145b081f38cd2016dd0456af5622ed5a406800d23218d29a2d0"
-    },
     "pacote-bonitobasicoviabonitoms": {
       "stem": "pacote-bonitobasicoviabonitoms",
       "source_url": "https://viajandocomdesconto.com/img/79ad1db6fd39f731.png",
@@ -568,13 +561,6 @@
       "etag": "\"d1c4b42e60544ed9\"",
       "last_modified": "Mon, 24 Aug 2026 13:49:14 GMT",
       "sha256": "3a33d1acbb0fa79f9c1424531bc6f88b2f0c121f1c22c67ba75e7e1447ee532a"
-    },
-    "pacote-euanatalemnycomaereo": {
-      "stem": "pacote-euanatalemnycomaereo",
-      "source_url": "https://viajandocomdesconto.com/img/18b4260a0fd705b4.png",
-      "etag": "\"18b4260a0fd705b4\"",
-      "last_modified": "Tue, 28 Jul 2026 11:34:08 GMT",
-      "sha256": "fd732a39e7c891c9b953c2ddd3211270a588242bfb70969a89b5c00b7c9136d5"
     },
     "pacote-euanatalnadisneylandcali": {
       "stem": "pacote-euanatalnadisneylandcali",
@@ -1075,10 +1061,10 @@
     },
     "pacote-italia": {
       "stem": "pacote-italia",
-      "source_url": "https://viajandocomdesconto.com/img/de42e131f87baaea.png",
-      "etag": "\"de42e131f87baaea\"",
+      "source_url": "https://viajandocomdesconto.com/img/3be2a2aec0319b08.png",
+      "etag": "\"3be2a2aec0319b08\"",
       "last_modified": "",
-      "sha256": "f7ace60fc5316145b081f38cd2016dd0456af5622ed5a406800d23218d29a2d0"
+      "sha256": "0705f781142b651409bfa11a83a2a72e9d54895cb2126ccec3989d8d54c0b318"
     },
     "pacote-italiacapitaissuicasepar": {
       "stem": "pacote-italiacapitaissuicasepar",
@@ -1086,13 +1072,6 @@
       "etag": "\"ff11d11ce78a11eb\"",
       "last_modified": "",
       "sha256": "75165bfc33979e60b599432fa34274db0b229ff158e135f4957a587fbcc3a155"
-    },
-    "pacote-italiaesuica": {
-      "stem": "pacote-italiaesuica",
-      "source_url": "https://viajandocomdesconto.com/img/2dc64fb87d2cd583.png",
-      "etag": "\"2dc64fb87d2cd583\"",
-      "last_modified": "Mon, 17 Aug 2026 19:36:06 GMT",
-      "sha256": "40f2795f55191283b2d454e20e6b6ab3c259cfc4a7f88c4c84ac545612bb57be"
     },
     "pacote-italiagrandiosa": {
       "stem": "pacote-italiagrandiosa",
@@ -1352,6 +1331,13 @@
       "etag": "\"03312f023053b4cd\"",
       "last_modified": "Thu, 06 Aug 2026 19:48:56 GMT",
       "sha256": "9852406eab6f2b8a9db9ce74f5b7fdd221ac9fccc2b9a5a7778e4c797a1b62e8"
+    },
+    "pacote-mendozabasico": {
+      "stem": "pacote-mendozabasico",
+      "source_url": "https://viajandocomdesconto.com/img/41b3491dd3c21bba.png",
+      "etag": "\"41b3491dd3c21bba\"",
+      "last_modified": "",
+      "sha256": "119ddf0c9693b7083a054f1437579c3cc82d88f8c514905a60a980ef04aff8f0"
     },
     "pacote-mendozacomaltamontanhaci": {
       "stem": "pacote-mendozacomaltamontanhaci",
@@ -1933,6 +1919,13 @@
       "etag": "\"d3c57bb57d633858\"",
       "last_modified": "",
       "sha256": "94ac890f9b2eec9395a45624dbe40754866d1926ee4d680fd456bedc64c13908"
+    },
+    "pacote-santiagocomcitytourgrati": {
+      "stem": "pacote-santiagocomcitytourgrati",
+      "source_url": "https://viajandocomdesconto.com/img/8a324a2f5d46fce7.png",
+      "etag": "\"8a324a2f5d46fce7\"",
+      "last_modified": "",
+      "sha256": "53c8374854d6cfe71b19343a567211893e3b86346d26f4218d30d3b0a5632625"
     },
     "pacote-santiagoessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
       "stem": "pacote-santiagoessencial-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
