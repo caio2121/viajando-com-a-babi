@@ -37,13 +37,6 @@
       "last_modified": "",
       "sha256": "81fbb6676e6dad8191314edecb0c71d88dc0abcd2ac9b0f21253b6e14c7e8786"
     },
-    "pacote-admiravelturquiadeinvern": {
-      "stem": "pacote-admiravelturquiadeinvern",
-      "source_url": "https://viajandocomdesconto.com/img/21e7ec07436b89b1.png",
-      "etag": "\"21e7ec07436b89b1\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:10 GMT",
-      "sha256": "f9abdb9988b0858b5a5ddee3054f82a839f640f541a1090a1b3ab5434b6d2699"
-    },
     "pacote-admiravelturquiadeinvern-2": {
       "stem": "pacote-admiravelturquiadeinvern-2",
       "source_url": "https://viajandocomdesconto.com/img/3a151e0782659261.webp",
@@ -302,6 +295,13 @@
       "etag": "\"0f7195ca70b99494\"",
       "last_modified": "",
       "sha256": "c9cf8bb87afceb842f2eafabed7bd97f17ea2d6437bc254cf57ff657dadf05b1"
+    },
+    "pacote-buenosairesessencialviaa": {
+      "stem": "pacote-buenosairesessencialviaa",
+      "source_url": "https://viajandocomdesconto.com/img/62fe58c83aed6d1b.png",
+      "etag": "\"62fe58c83aed6d1b\"",
+      "last_modified": "",
+      "sha256": "8319562902c16b52a11cebd6b7985305b3619255694d283c09fb5f1e549e67c0"
     },
     "pacote-caldasnovasviaaeroportoc": {
       "stem": "pacote-caldasnovasviaaeroportoc",
@@ -562,13 +562,6 @@
       "last_modified": "Mon, 24 Aug 2026 13:49:14 GMT",
       "sha256": "3a33d1acbb0fa79f9c1424531bc6f88b2f0c121f1c22c67ba75e7e1447ee532a"
     },
-    "pacote-euanatalnadisneylandcali": {
-      "stem": "pacote-euanatalnadisneylandcali",
-      "source_url": "https://viajandocomdesconto.com/img/9f51ff23e334ce16.png",
-      "etag": "\"9f51ff23e334ce16\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:10 GMT",
-      "sha256": "777784b9a25081960404d6d74def0d96113c1a6d8cdce07becea3f29e674963c"
-    },
     "pacote-euaorlando4parquesdisney": {
       "stem": "pacote-euaorlando4parquesdisney",
       "source_url": "https://viajandocomdesconto.com/img/856f79c65d6540a3.png",
@@ -617,13 +610,6 @@
       "etag": "\"d2f5c1bc21d7acf8\"",
       "last_modified": "",
       "sha256": "4f38d866917e893b7a5bc4ede5fe570ec386a46470d1637f5a90f1ca82037cf3"
-    },
-    "pacote-europanatalnadisneylandp": {
-      "stem": "pacote-europanatalnadisneylandp",
-      "source_url": "https://viajandocomdesconto.com/img/f00fd8814dda4240.png",
-      "etag": "\"f00fd8814dda4240\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:10 GMT",
-      "sha256": "9db05ee6b42e6ac1381df1f7e55bc0f8a7d757a66aa0094a3cdca995ad3e61db"
     },
     "pacote-europareveillon2027embar": {
       "stem": "pacote-europareveillon2027embar",
@@ -1072,13 +1058,6 @@
       "etag": "\"ff11d11ce78a11eb\"",
       "last_modified": "",
       "sha256": "75165bfc33979e60b599432fa34274db0b229ff158e135f4957a587fbcc3a155"
-    },
-    "pacote-italiagrandiosa": {
-      "stem": "pacote-italiagrandiosa",
-      "source_url": "https://viajandocomdesconto.com/img/d73ef77b82ad668a.png",
-      "etag": "\"d73ef77b82ad668a\"",
-      "last_modified": "Wed, 16 Sep 2026 14:22:47 GMT",
-      "sha256": "5882f6fd5e18e00da92179f3028e99eb2fda9d269fff14044ac3c83210ed8cb0"
     },
     "pacote-japaobanzai": {
       "stem": "pacote-japaobanzai",
