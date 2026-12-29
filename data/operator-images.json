@@ -618,13 +618,6 @@
       "last_modified": "Mon, 24 Aug 2026 13:49:14 GMT",
       "sha256": "3a33d1acbb0fa79f9c1424531bc6f88b2f0c121f1c22c67ba75e7e1447ee532a"
     },
-    "pacote-euareveillon2027emmiamic": {
-      "stem": "pacote-euareveillon2027emmiamic",
-      "source_url": "https://viajandocomdesconto.com/img/c78488084c72fcdc.png",
-      "etag": "\"c78488084c72fcdc\"",
-      "last_modified": "Fri, 31 Jul 2026 19:12:37 GMT",
-      "sha256": "58f0e8fc9dae37ce936ba2761ff571fa9970424249c39021a4406d84386624b4"
-    },
     "pacote-euareveillon2027emnovayo": {
       "stem": "pacote-euareveillon2027emnovayo",
       "source_url": "https://viajandocomdesconto.com/img/8d46b480459955ce.png",
@@ -659,55 +652,6 @@
       "etag": "\"d2f5c1bc21d7acf8\"",
       "last_modified": "",
       "sha256": "4f38d866917e893b7a5bc4ede5fe570ec386a46470d1637f5a90f1ca82037cf3"
-    },
-    "pacote-europareveillon2027embar": {
-      "stem": "pacote-europareveillon2027embar",
-      "source_url": "https://viajandocomdesconto.com/img/dd22255315bfde88.png",
-      "etag": "\"dd22255315bfde88\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:09 GMT",
-      "sha256": "97373055ceb69a2c33e015e6a05432ce3f216d0dfddfee1da44c45f51321f0fb"
-    },
-    "pacote-europareveillon2027emfra": {
-      "stem": "pacote-europareveillon2027emfra",
-      "source_url": "https://viajandocomdesconto.com/img/cf05ad451ea91abb.png",
-      "etag": "\"cf05ad451ea91abb\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:09 GMT",
-      "sha256": "0c5148df27d82f5da8ceaa5c024fc518ba8717f140e9a03c294a01105bcae1d7"
-    },
-    "pacote-europareveillon2027emlon": {
-      "stem": "pacote-europareveillon2027emlon",
-      "source_url": "https://viajandocomdesconto.com/img/b6d895e222df0167.png",
-      "etag": "\"b6d895e222df0167\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:10 GMT",
-      "sha256": "b4bf3173895367f4ab9d5a95abaccc4a4132f4e83374c9d60c6327ac0a83b08e"
-    },
-    "pacote-europareveillon2027emmad": {
-      "stem": "pacote-europareveillon2027emmad",
-      "source_url": "https://viajandocomdesconto.com/img/a325ba838fd2c577.png",
-      "etag": "\"a325ba838fd2c577\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:09 GMT",
-      "sha256": "6bcfcc8a192d2111aa99bb2f11a08fcd77ec6bba3e1f162a4da6ea45a138fb4d"
-    },
-    "pacote-europareveillon2027emmil": {
-      "stem": "pacote-europareveillon2027emmil",
-      "source_url": "https://viajandocomdesconto.com/img/0eae419c20780cd2.png",
-      "etag": "\"0eae419c20780cd2\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:09 GMT",
-      "sha256": "f02597c7498c0c713963ea28f7142d2ca6b00f92fbc46297e540aafb0e287f64"
-    },
-    "pacote-europareveillon2027empar": {
-      "stem": "pacote-europareveillon2027empar",
-      "source_url": "https://viajandocomdesconto.com/img/98f39740339783c6.png",
-      "etag": "\"98f39740339783c6\"",
-      "last_modified": "Fri, 31 Jul 2026 19:01:09 GMT",
-      "sha256": "26aa71213802764948e900f1caf812f5f2a7673a5ba087175fc8a94c905893cd"
-    },
-    "pacote-europareveillon2027emrom": {
-      "stem": "pacote-europareveillon2027emrom",
-      "source_url": "https://viajandocomdesconto.com/img/3be2a2aec0319b08.png",
-      "etag": "\"3be2a2aec0319b08\"",
-      "last_modified": "Fri, 31 Jul 2026 21:10:17 GMT",
-      "sha256": "0705f781142b651409bfa11a83a2a72e9d54895cb2126ccec3989d8d54c0b318"
     },
     "pacote-europareveillonnadisneyl": {
       "stem": "pacote-europareveillonnadisneyl",
@@ -1122,12 +1066,19 @@
       "last_modified": "Mon, 27 Jul 2026 14:00:03 GMT",
       "sha256": "fe4a9b294c006b13b18e70e6debc862c974cc945dd66414d8d285a514f3f8dcc"
     },
+    "pacote-itacarecomilheus8dias": {
+      "stem": "pacote-itacarecomilheus8dias",
+      "source_url": "https://viajandocomdesconto.com/img/171eba16e17d1f49.png",
+      "etag": "\"171eba16e17d1f49\"",
+      "last_modified": "",
+      "sha256": "fe4a9b294c006b13b18e70e6debc862c974cc945dd66414d8d285a514f3f8dcc"
+    },
     "pacote-italia": {
       "stem": "pacote-italia",
-      "source_url": "https://viajandocomdesconto.com/img/3be2a2aec0319b08.png",
-      "etag": "\"3be2a2aec0319b08\"",
+      "source_url": "https://viajandocomdesconto.com/img/a987f46fca5fa6aa.png",
+      "etag": "\"a987f46fca5fa6aa\"",
       "last_modified": "",
-      "sha256": "0705f781142b651409bfa11a83a2a72e9d54895cb2126ccec3989d8d54c0b318"
+      "sha256": "a9f60273a752bf012e01a1b0419ccde3fb3ed81c84d8e4a8951b79fc90ab4a01"
     },
     "pacote-italiacapitaissuicasepar": {
       "stem": "pacote-italiacapitaissuicasepar",
@@ -1801,20 +1752,6 @@
       "last_modified": "Fri, 31 Jul 2026 21:08:55 GMT",
       "sha256": "ea7f7a252812d523d054083dde4c1589f8a93d26a50bdc42346c73c1adace25c"
     },
-    "pacote-portugalreveillon2027nai": {
-      "stem": "pacote-portugalreveillon2027nai",
-      "source_url": "https://viajandocomdesconto.com/img/1dcddbe77389847d.png",
-      "etag": "\"1dcddbe77389847d\"",
-      "last_modified": "Fri, 31 Jul 2026 19:12:37 GMT",
-      "sha256": "5ee14b881bf591d7a31908fac3b8e1e84f2abe5f6005600c4659476bc2b333c9"
-    },
-    "pacote-portugalreveillon2027nop": {
-      "stem": "pacote-portugalreveillon2027nop",
-      "source_url": "https://viajandocomdesconto.com/img/22f0f259fd1425c5.png",
-      "etag": "\"22f0f259fd1425c5\"",
-      "last_modified": "Fri, 31 Jul 2026 19:12:37 GMT",
-      "sha256": "befd776bf02ededa2a36a513fff4b8e7ae44a737c369cb4a18aa0ebbce6a5e82"
-    },
     "pacote-pratagybeachresortalagoa": {
       "stem": "pacote-pratagybeachresortalagoa",
       "source_url": "https://viajandocomdesconto.com/img/8bd0f26555ed2d0c.webp",
@@ -1870,13 +1807,6 @@
       "etag": "\"1363b2a0e14846dd\"",
       "last_modified": "Mon, 28 Sep 2026 15:39:24 GMT",
       "sha256": "faf697929a3494bd335700e2ac0d33fcbc39704dad440089d6677e0ac0c35320"
-    },
-    "pacote-reveillon2027emdubaicoma": {
-      "stem": "pacote-reveillon2027emdubaicoma",
-      "source_url": "https://viajandocomdesconto.com/img/4b31211d23f89954.png",
-      "etag": "\"4b31211d23f89954\"",
-      "last_modified": "Fri, 31 Jul 2026 21:10:57 GMT",
-      "sha256": "b4388d4297b8690ce40cfd83ba822301454938e3d7dbe3e2fe47983c2e38b65d"
     },
     "pacote-reveillonemfozdoiguacu": {
       "stem": "pacote-reveillonemfozdoiguacu",
