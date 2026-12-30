@@ -310,13 +310,6 @@
       "last_modified": "Wed, 26 Aug 2026 13:54:03 GMT",
       "sha256": "df3cf9e63c4ae423975baf2ed46d220194752555352f93e66d6fea7d9ae4d676"
     },
-    "pacote-buenosairescomcitytourgr": {
-      "stem": "pacote-buenosairescomcitytourgr",
-      "source_url": "https://viajandocomdesconto.com/img/b34d03897421f35a.png",
-      "etag": "\"b34d03897421f35a\"",
-      "last_modified": "Mon, 28 Sep 2026 13:48:19 GMT",
-      "sha256": "bfb0e8a28b46426a419c94746a3c9429a2c1ee68d745e48ad4ff0b433b8b39fa"
-    },
     "pacote-buenosairescomcitytourgr-2": {
       "stem": "pacote-buenosairescomcitytourgr-2",
       "source_url": "https://viajandocomdesconto.com/img/0f7195ca70b99494.webp",
@@ -618,13 +611,6 @@
       "last_modified": "Mon, 24 Aug 2026 13:49:14 GMT",
       "sha256": "3a33d1acbb0fa79f9c1424531bc6f88b2f0c121f1c22c67ba75e7e1447ee532a"
     },
-    "pacote-euareveillon2027emnovayo": {
-      "stem": "pacote-euareveillon2027emnovayo",
-      "source_url": "https://viajandocomdesconto.com/img/8d46b480459955ce.png",
-      "etag": "\"8d46b480459955ce\"",
-      "last_modified": "Fri, 31 Jul 2026 19:12:37 GMT",
-      "sha256": "b5bb697e08685e3ec428b478a87f2dc62c34c87c9f7aed86b10e67e06f68c141"
-    },
     "pacote-europacarnavalemlisboaco": {
       "stem": "pacote-europacarnavalemlisboaco",
       "source_url": "https://viajandocomdesconto.com/img/dc95f78592e6b66d.webp",
@@ -652,13 +638,6 @@
       "etag": "\"d2f5c1bc21d7acf8\"",
       "last_modified": "",
       "sha256": "4f38d866917e893b7a5bc4ede5fe570ec386a46470d1637f5a90f1ca82037cf3"
-    },
-    "pacote-europareveillonnadisneyl": {
-      "stem": "pacote-europareveillonnadisneyl",
-      "source_url": "https://viajandocomdesconto.com/img/99b566cb8f631f46.webp",
-      "etag": "\"99b566cb8f631f46\"",
-      "last_modified": "",
-      "sha256": "1f829e7b9742d858421d08c06fb5cb78ee11216305f85ba1cfc2d876066c5adc"
     },
     "pacote-europaumaviagementresonh": {
       "stem": "pacote-europaumaviagementresonh",
@@ -1051,6 +1030,13 @@
       "etag": "\"f713fe32bf2e57c3\"",
       "last_modified": "",
       "sha256": "6654e02bf413570116a4429089a9bbf1f83f817bfaac3980092709e757284422"
+    },
+    "pacote-islasmaldivashotelcocoon": {
+      "stem": "pacote-islasmaldivashotelcocoon",
+      "source_url": "https://viajandocomdesconto.com/img/3a252d018ecf8d81.png",
+      "etag": "\"3a252d018ecf8d81\"",
+      "last_modified": "",
+      "sha256": "a78e270838e40e9a9a05e5f07e5cf08f1e2c18c1f004c20817b033da0a57748e"
     },
     "pacote-itacarecomcaminhadapraia": {
       "stem": "pacote-itacarecomcaminhadapraia",
@@ -1744,13 +1730,6 @@
       "etag": "\"be346cdd0c5c2ad4\"",
       "last_modified": "",
       "sha256": "fa20c5687c7ac262fc66ff1d75f93c3a5444bb3478493e25355052d21cafa577"
-    },
-    "pacote-portugalreveillon2027eml": {
-      "stem": "pacote-portugalreveillon2027eml",
-      "source_url": "https://viajandocomdesconto.com/img/c5dbeb3068375548.png",
-      "etag": "\"c5dbeb3068375548\"",
-      "last_modified": "Fri, 31 Jul 2026 21:08:55 GMT",
-      "sha256": "ea7f7a252812d523d054083dde4c1589f8a93d26a50bdc42346c73c1adace25c"
     },
     "pacote-pratagybeachresortalagoa": {
       "stem": "pacote-pratagybeachresortalagoa",
