@@ -597,13 +597,6 @@
       "last_modified": "Thu, 15 Oct 2026 13:30:24 GMT",
       "sha256": "903ace8297cc336537fbc2bef704d76945e84bc0aa3d62916f1c33bc966d1e8d"
     },
-    "pacote-espetaculograndedesfiled-3": {
-      "stem": "pacote-espetaculograndedesfiled-3",
-      "source_url": "https://viajandocomdesconto.com/img/761195677d577bd1.png",
-      "etag": "\"761195677d577bd1\"",
-      "last_modified": "Tue, 29 Sep 2026 13:18:09 GMT",
-      "sha256": "2846b437a677b28aea00645fcbc27aa0afa58a6aaf6ca6ce9c387494336c65c0"
-    },
     "pacote-essenciasdaindiacomrajas": {
       "stem": "pacote-essenciasdaindiacomrajas",
       "source_url": "https://viajandocomdesconto.com/img/d1c4b42e60544ed9.png",
@@ -1794,26 +1787,12 @@
       "last_modified": "Mon, 27 Jul 2026 13:30:06 GMT",
       "sha256": "2af46c50e892a1f5526a5df7e7fccf79bb6dfaab08228b70ae1ea480586e7ca4"
     },
-    "pacote-reveillonemgramado": {
-      "stem": "pacote-reveillonemgramado",
-      "source_url": "https://viajandocomdesconto.com/img/483c244889153b34.webp",
-      "etag": "\"483c244889153b34\"",
-      "last_modified": "Sun, 19 Jul 2026 23:57:53 GMT",
-      "sha256": "5b3e57b89402253233894bee58a35fd3e4e7e3b61549c48539e80f4e91879a63"
-    },
     "pacote-reveillonemgramadocomcei": {
       "stem": "pacote-reveillonemgramadocomcei",
       "source_url": "https://viajandocomdesconto.com/img/23ff83a670ca0122.png",
       "etag": "\"23ff83a670ca0122\"",
       "last_modified": "Tue, 06 Oct 2026 15:29:30 GMT",
       "sha256": "102ed29b43fd91ac9754136baa34812e6fdc8c54af7620dbc678830ecb5e9c3e"
-    },
-    "pacote-reveillonemportoalegreco-2": {
-      "stem": "pacote-reveillonemportoalegreco-2",
-      "source_url": "https://viajandocomdesconto.com/img/db5fd9db1e8328bc.webp",
-      "etag": "\"db5fd9db1e8328bc\"",
-      "last_modified": "",
-      "sha256": "ccc1f2edd93d55c8bfbd987263b044a0e0735ebaa4722e6b47c0dd43e31895f9"
     },
     "pacote-reveillonemportoseguro": {
       "stem": "pacote-reveillonemportoseguro",
